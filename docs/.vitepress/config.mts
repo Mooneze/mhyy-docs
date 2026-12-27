@@ -2,14 +2,15 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  base: '/mhyy.py/',
+  lang: 'zh-CN',
+  base: '/mhyy-docs/',
   title: "MHYY.PY",
   description: "米哈云游（云·原神、云·星穹铁道）签到方法及其他方法的API封装",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: '主页', link: '/' },
-      { text: 'API 参考', link: '/api/interface/' }
+      { text: 'API 参考', link: '/api/interface' }
     ],
 
     sidebar: [

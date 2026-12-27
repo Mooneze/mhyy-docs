@@ -12,7 +12,7 @@ hero:
       link: /usage/quick_start
     - theme: alt
       text: API 参考
-      link: /api/interface/
+      link: /api/interface
 
 features:
   - title: 多游戏支持
