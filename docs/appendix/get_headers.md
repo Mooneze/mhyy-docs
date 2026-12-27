@@ -9,7 +9,7 @@
 
 详见 [**Mooneze/Easy-MHYY**](https://github.com/Mooneze/Easy-MHYY)。
 
-若您使用了本方法获取 Headers，请参考 [此处](../usage/multi_client_support.md#_1) 进行配置。
+若您使用了本方法获取 Headers，请参考 [此处](../usage/multi_client_support.md#米哈云游网页版) 进行配置。
 
 ## 其他平台
 
@@ -21,4 +21,4 @@
 
 获取你在 Android 平台的 Headers。
 
-若您使用了本方法获取 Headers，请参考 [此处](../usage/multi_client_support.md#_2) 进行配置。
+若您使用了本方法获取 Headers，请参考 [此处](../usage/multi_client_support.md#安卓版) 进行配置。
