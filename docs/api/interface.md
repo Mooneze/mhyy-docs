@@ -15,7 +15,7 @@ _mhyy.Client()_
 >
 > **形参:**
 >
-> - user ([**User**](#User)): 发起请求的用户。
+> - user ([**User**](#user)): 发起请求的用户。
 >
 > **返回值:** [`WalletData`](#walletdata) - 该用户的钱包数据。
 
@@ -26,7 +26,7 @@ type_: Optional[[NotificationType](#notificationtype)] = None, is_sort: Optional
 >
 > **形参:**
 >
-> - user ([**User**](#User)): 发起请求的用户。
+> - user ([**User**](#user)): 发起请求的用户。
 > - status (**Optional[[NotificationStatus](#notificationstatus)]**): 筛选指定的通知状态。
 > - type_ (**Optional[[NotificationType](#notificationtype)]**): 筛选指定的通知种类。
 > - Optional (**Optional[bool]**): 是否排序。
